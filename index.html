@@ -8,9 +8,11 @@
     @font-face {
         font-family: Georgia;
         src: url("Georgia.ttf");
-    } body {
+    } 
+    body {
         background: whitesmoke;
-    } #page {
+    } 
+    #page {
         width: 928px;
         height: 1224px;
         background: white;
@@ -18,14 +20,27 @@
         padding: 48px;
         border: 1px solid darkgray;
         box-shadow: 2px 3px 6px darkgray;
-    } h1 {
+    } 
+    .back-link {
+        display: inline-block;
+        color: blue;
+        font: 14pt/1.4em Georgia, serif;
+        text-decoration: underline;
+        margin-bottom: 12px;
+    }
+    .back-link:hover {
+        color: darkblue;
+    }
+    h1 {
         font: 48pt/1.0em 'Dancing Script', cursive;
         text-align: center;
         text-shadow: 2px 3px 6px darkorange;
-    } h2 {
+    } 
+    h2 {
         font: italic 14pt/2.4em Georgia, serif;
         text-align: center;
-    } form {
+    } 
+    form {
         margin: 0 auto;
         background: lightyellow;
         border: 1px solid dimgray;
@@ -37,6 +52,7 @@
 
 <body>
 <div id="page">
+<a href="https://edelcoro.github.io/t_page/" class="back-link">Back</a>
 <h1>Contact Form</h1>
 
 <form action="/action_page.php">
